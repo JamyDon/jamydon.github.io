@@ -13,7 +13,10 @@ redirect_from:
     <div class="hero__media">
       <img class="hero__photo" src="/images/CNTower.jpg" alt="Chenming Tang">
     </div>
-    <p class="hero__intro">{{ site.author.bio }}</p>
+    <div class="hero__intro">
+      <p>Master's student in Computer Science at Peking University</p>
+      <p>Computational Linguistics (CL) &amp; Natural Language Processing (NLP)</p>
+    </div>
   </div>
   <p class="hero__interests"><span class="hero__label">Research interests</span> Knowledge-centric NLP · Linguistics for LMs · Personalization · NLP Applications</p>
   <p class="links-row">
