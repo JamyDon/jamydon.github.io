@@ -6,6 +6,7 @@
 /* Tokens ------------------------------------------------------------------ */
 
 :root {
+  --content-width: 720px;
   --bg: #ffffff;
   --surface: #f6f7f8;
   --text: #33373b;
@@ -159,7 +160,7 @@ th { color: var(--heading); font-weight: 600; }
   align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
-  max-width: 720px;
+  max-width: var(--content-width);
   height: 60px;
   margin: 0 auto;
   padding: 0 24px;
@@ -215,7 +216,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 #main {
   flex: 1 0 auto;
   width: 100%;
-  max-width: 720px;
+  max-width: var(--content-width);
   margin: 0 auto;
   padding: 0 24px;
 }
@@ -406,10 +407,14 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 }
 
 .cv-entry__meta-inline {
+  color: var(--heading);
+  font-weight: 600;
+}
+.cv-entry__meta-inline::before {
+  content: " · ";
   color: var(--text-muted);
   font-weight: 400;
 }
-.cv-entry__meta-inline::before { content: " · "; }
 
 .cv-entry__meta,
 .cv-entry__detail {
@@ -526,7 +531,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.35rem 1.5rem;
-  max-width: 720px;
+  max-width: var(--content-width);
   margin: 0 auto;
   padding: 1.5rem 24px 2.25rem;
   color: var(--text-muted);

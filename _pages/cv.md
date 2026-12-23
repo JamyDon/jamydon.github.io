@@ -11,8 +11,8 @@ redirect_from:
 ## Education
 
 <div class="cv-list">
-  {% include cv-entry.html date="2024 - 2027" title="M.S. (Academic) in Computer Science" meta="Peking University" detail="Advisor: Prof. Yunfang Wu" %}
-  {% include cv-entry.html date="2020 - 2024" title="B.S. in Computer Science" meta="Peking University" detail="GPA: 3.72/4.00" %}
+  {% include cv-entry.html date="2024 - 2027" title="M.S. (Academic) in Computer Science" meta="Peking University" inline_meta=true %}
+  {% include cv-entry.html date="2020 - 2024" title="B.S. in Computer Science" meta="Peking University" inline_meta=true %}
 </div>
 
 ## Publications
