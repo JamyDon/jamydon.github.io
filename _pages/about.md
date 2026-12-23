@@ -8,32 +8,34 @@ redirect_from:
 ---
 
 <div class="hero">
-  <div class="hero__body">
-    <h1 class="hero__name">Chenming Tang</h1>
-    <p class="hero__bio">I am a Master's student in <a href="https://cs.pku.edu.cn/English/Home.htm">Computer Science</a> at <a href="https://english.pku.edu.cn/">Peking University</a>, advised by Prof. <a href="https://cs.pku.edu.cn/info/1083/1705.htm">Yunfang Wu</a>. Before that, I got my Bachelor's degree at <a href="http://eecs.pku.edu.cn/en/">School of EECS</a>, <a href="https://english.pku.edu.cn/">Peking University</a>. My research spans various facets of NLP and generally aims to make NLP models better assistants for human through cost-friendly approaches.</p>
-    <p class="hero__interests"><span class="hero__label">Research interests</span> Knowledge-centric NLP · Linguistics for LMs · Personalization · NLP Applications</p>
-    <p class="links-row">
-      <a href="https://scholar.google.com/citations?user=qQ6PBaMAAAAJ">Google Scholar</a><span class="sep">·</span><a href="https://github.com/JamyDon">GitHub</a><span class="sep">·</span><a href="https://twitter.com/chenming_tang">X</a><span class="sep">·</span><a href="/contact/">Contact</a>
-    </p>
+  <div class="hero__top">
+    <div class="hero__media">
+      <img class="hero__photo" src="/images/CNTower.jpg" alt="Chenming Tang">
+    </div>
+    <div class="hero__intro">
+      <h1 class="hero__name">Chenming Tang</h1>
+      <p class="hero__bio">I am a Master's student in <a href="https://cs.pku.edu.cn/English/Home.htm">Computer Science</a> at <a href="https://english.pku.edu.cn/">Peking University</a>, advised by Prof. <a href="https://cs.pku.edu.cn/info/1083/1705.htm">Yunfang Wu</a>. Before that, I got my Bachelor's degree at <a href="http://eecs.pku.edu.cn/en/">School of EECS</a>, <a href="https://english.pku.edu.cn/">Peking University</a>. My research spans various facets of NLP and generally aims to make NLP models better assistants for human through cost-friendly approaches.</p>
+    </div>
   </div>
-  <div class="hero__media">
-    <img class="hero__photo" src="/images/CNTower.jpg" alt="Chenming Tang">
-  </div>
+  <p class="hero__interests"><span class="hero__label">Research interests</span> Knowledge-centric NLP · Linguistics for LMs · Personalization · NLP Applications</p>
+  <p class="links-row">
+    <a href="https://scholar.google.com/citations?user=qQ6PBaMAAAAJ">Google Scholar</a><span class="sep">·</span><a href="https://github.com/JamyDon">GitHub</a><span class="sep">·</span><a href="https://twitter.com/chenming_tang">X</a><span class="sep">·</span><a href="/contact/">Contact</a>
+  </p>
 </div>
 
 <script>
 (function () {
-  /* Size the square photo so it matches the profile's height. */
+  /* On wide screens, size the square photo to the intro's height. */
   var hero = document.querySelector('.hero');
   if (!hero) return;
-  var body = hero.querySelector('.hero__body');
+  var intro = hero.querySelector('.hero__intro');
   var media = hero.querySelector('.hero__media');
-  var stacked = window.matchMedia('(max-width: 859px)');
+  var wide = window.matchMedia('(min-width: 860px)');
   function fit() {
-    if (stacked.matches) { media.style.width = ''; return; }
+    if (!wide.matches) { media.style.width = ''; return; }
     var w = 0;
     for (var i = 0; i < 10; i++) {
-      var h = body.offsetHeight;
+      var h = intro.offsetHeight;
       if (Math.abs(h - w) < 1) break;
       w = h;
       media.style.width = w + 'px';
