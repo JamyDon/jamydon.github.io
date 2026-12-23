@@ -273,7 +273,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 .hero__top {
   display: flex;
   align-items: flex-start;
-  gap: 2.5rem;
+  gap: 1.5rem;
 }
 
 .hero__media {
@@ -281,6 +281,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   flex: 0 0 auto;
   order: 2;
   width: 190px;
+  margin-right: 12px;
   aspect-ratio: 1 / 1;
   overflow: hidden;
 }
