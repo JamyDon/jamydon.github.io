@@ -16,6 +16,7 @@
   venue: "AAAI 2027"
   venue_full: "The 41st Annual AAAI Conference on Artificial Intelligence"
   date: 2027-02-16
+  home_selected: true
   cv_group: refereed
   links:
     - label: Preprint
@@ -136,7 +137,6 @@
   venue: "EMNLP 2024"
   venue_full: "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing"
   date: 2024-11-12
-  home_selected: true
   cv_group: refereed
   links:
     - label: Publication

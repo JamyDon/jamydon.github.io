@@ -9,12 +9,7 @@ redirect_from:
 
 Hi, I'm Chenming Tang – a Master's student in [Computer Science](https://cs.pku.edu.cn/English/Home.htm) at [Peking University](https://english.pku.edu.cn/), advised by Prof. [Yunfang Wu](https://cs.pku.edu.cn/info/1083/1705.htm). Before that, I got my Bachelor's degree at [School of EECS](http://eecs.pku.edu.cn/en/), [Peking University](https://english.pku.edu.cn/). My research spans various facets of NLP and generally aims to make NLP models better assistants for human through cost-friendly approaches.
 
-<p class="research-chips" aria-label="Research interests"><span class="research-chip">RAG</span><span class="research-chip">Memory</span><span class="research-chip">Personalization</span><span class="research-chip">NLP Applications</span></p>
-
-<div class="profile-note">
-  <p><strong>I’m actively seeking a PhD opportunity for Fall 2027 (US, SG and HK preferred), and I’d love to connect with like-minded academic researchers.</strong></p>
-  <p>For an in-depth overview of my background and accomplishments, please feel free to check out <span class="profile-note__actions"><a href="http://jamydon.github.io/cv/" class="pub-link pub-link--cv"><i class="fa fa-file-lines"></i>CV</a> <a href="http://jamydon.github.io/contact/" class="pub-link pub-link--contact"><i class="fa fa-envelope"></i>Contact</a></span></p>
-</div>
+<p class="research-chips" aria-label="Research interests"><span class="research-chip">Knowledge-centric NLP</span><span class="research-chip">Linguistics for LMs</span><span class="research-chip">Personalization</span><span class="research-chip">NLP Applications</span></p>
 
 ## Education
 
@@ -40,9 +35,10 @@ Hi, I'm Chenming Tang – a Master's student in [Computer Science](https://cs.pk
   {% include cv-entry.html date="Jul 2025 - May 2026" title="Research Intern" meta="Tencent HY" inline_meta=true inline_meta_prominent=true %}
 </div>
 
-## Honors and Awards
+## Selected Honors and Awards
 
 <div class="cv-list cv-list--compact">
+  {% include cv-entry.html date="2026" title="Top Reviewer" meta="NeurIPS 2026" inline_meta=true inline_meta_plain=true %}
   {% include cv-entry.html date="2026" title="Ubiquant Scholarship" meta="Ubiquant" inline_meta=true inline_meta_plain=true %}
   {% include cv-entry.html date="2024" title="Outstanding Graduate" meta="Peking University" inline_meta=true inline_meta_plain=true %}
   {% include cv-entry.html date="2023" title="Exceptional Award for Academic Innovation (top 1%)" meta="Peking University" inline_meta=true inline_meta_plain=true %}
