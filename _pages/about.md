@@ -8,7 +8,6 @@ redirect_from:
 ---
 
 <div class="hero">
-  <img class="hero__avatar" src="/images/CNTower.jpg" alt="Chenming Tang">
   <div class="hero__body">
     <h1 class="hero__name">Chenming Tang</h1>
     <p class="hero__bio">I am a Master's student in <a href="https://cs.pku.edu.cn/English/Home.htm">Computer Science</a> at <a href="https://english.pku.edu.cn/">Peking University</a>, advised by Prof. <a href="https://cs.pku.edu.cn/info/1083/1705.htm">Yunfang Wu</a>. Before that, I got my Bachelor's degree at <a href="http://eecs.pku.edu.cn/en/">School of EECS</a>, <a href="https://english.pku.edu.cn/">Peking University</a>. My research spans various facets of NLP and generally aims to make NLP models better assistants for human through cost-friendly approaches.</p>
@@ -17,7 +16,33 @@ redirect_from:
       <a href="https://scholar.google.com/citations?user=qQ6PBaMAAAAJ">Google Scholar</a><span class="sep">·</span><a href="https://github.com/JamyDon">GitHub</a><span class="sep">·</span><a href="https://twitter.com/chenming_tang">X</a><span class="sep">·</span><a href="/contact/">Contact</a>
     </p>
   </div>
+  <div class="hero__media">
+    <img class="hero__photo" src="/images/CNTower.jpg" alt="Chenming Tang">
+  </div>
 </div>
+
+<script>
+(function () {
+  /* Size the square photo so it matches the profile's height. */
+  var hero = document.querySelector('.hero');
+  if (!hero) return;
+  var body = hero.querySelector('.hero__body');
+  var media = hero.querySelector('.hero__media');
+  var stacked = window.matchMedia('(max-width: 859px)');
+  function fit() {
+    if (stacked.matches) { media.style.width = ''; return; }
+    var w = 0;
+    for (var i = 0; i < 10; i++) {
+      var h = body.offsetHeight;
+      if (Math.abs(h - w) < 1) break;
+      w = h;
+      media.style.width = w + 'px';
+    }
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
+</script>
 
 ## Education
 
