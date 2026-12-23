@@ -1,12 +1,22 @@
 # Publications data file
 # Each entry: title, authors, venue (short for badge), venue_full, date (for sorting), links (ordered by priority)
 
+- title: "Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect"
+  authors: "**Chenming Tang**, Haolin Li, Yiran Li, Zixian Yang, Lizhu Zhai, Rui Sun, Qizhou Huang, Yunfang Wu"
+  venue: "arXiv 2026"
+  venue_full: "arXiv preprint arXiv:2611.30181"
+  date: 2026-11-23
+  cv_group: preprint
+  links:
+    - label: Preprint
+      url: https://arxiv.org/abs/2611.30181
+
 - title: "Select-And-Extract: A Lightweight Plugin for Retrieval-Augmented Generation"
   authors: "**Chenming Tang**, Jiawei Han"
-  venue: "arXiv 2026"
-  venue_full: "arXiv preprint arXiv:2608.00658"
-  date: 2026-08-01
-  cv_group: preprint
+  venue: "AAAI 2027"
+  venue_full: "The 41st Annual AAAI Conference on Artificial Intelligence"
+  date: 2027-02-16
+  cv_group: refereed
   links:
     - label: Preprint
       url: https://arxiv.org/abs/2608.00658
