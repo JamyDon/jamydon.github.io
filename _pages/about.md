@@ -14,9 +14,9 @@ redirect_from:
     </div>
     <div class="hero__intro">
       <h1 class="hero__name">Chenming Tang</h1>
-      <p>Master's student in Computer Science at Peking University</p>
+      <p>Master's student @ Peking University</p>
       <p>Computational Linguistics (CL) &amp; Natural Language Processing (NLP)</p>
-      <p class="hero__interests"><span class="hero__label">Research interests</span> Knowledge-centric NLP · Linguistics for LMs · Personalization · NLP Applications</p>
+      <p class="hero__interests">Knowledge-centric NLP · Linguistics for LMs · Personalization · NLP Applications</p>
       <div class="links-row">
         <a href="https://scholar.google.com/citations?user=qQ6PBaMAAAAJ">Google Scholar</a><span class="sep">·</span><a href="https://github.com/JamyDon">GitHub</a><span class="sep">·</span><a href="https://twitter.com/chenming_tang">X</a><span class="sep">·</span><a href="/contact/">Contact</a>
       </div>

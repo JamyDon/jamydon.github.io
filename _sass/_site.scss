@@ -325,11 +325,6 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   font-size: 14px;
   line-height: 1.6;
 }
-.hero__label {
-  margin-right: 0.35em;
-  color: var(--heading);
-  font-weight: 600;
-}
 
 .hero .links-row { margin: 0; }
 
@@ -588,8 +583,8 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   .hero__top { display: flow-root; }
   .hero__media {
     float: right;
-    width: 96px;
-    margin: 0.2rem 0 0.4rem 1.1rem;
+    width: clamp(96px, 26%, 150px);
+    margin: 0.25rem 0 0.4rem 1rem;
   }
 }
 
