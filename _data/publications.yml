@@ -30,18 +30,10 @@
   date: 2026-10-24
   cv_group: refereed
   links:
+    - label: Publication
+      url: https://aclanthology.org/2026.emnlp-main.451/
     - label: Preprint
       url: https://arxiv.org/abs/2605.28396
-
-- title: "RLVR Datasets and Where to Find Them: Tracing Data Lineage for Better Training Data"
-  authors: "Hsiu-Yuan Huang, Weijie Liu, **Chenming Tang**, Sanwoo Lee, Kai Yang, Yangkun Chen, Saiyong Yang, Yunfang Wu"
-  venue: "arXiv 2026"
-  venue_full: "arXiv preprint arXiv:2605.26971"
-  date: 2026-05-28
-  cv_group: preprint
-  links:
-    - label: Preprint
-      url: https://arxiv.org/abs/2605.26971
 
 - title: "Democratizing Tool Learning with Environments Fully Simulated by a Free 8B Language Model"
   authors: "**Chenming Tang**, Hsiu-Yuan Huang, Weijie Liu, Junqiang Zheng, Saiyong Yang, Yunfang Wu"
@@ -51,10 +43,12 @@
   home_selected: true
   cv_group: refereed
   links:
+    - label: Publication
+      url: https://neurips.cc/virtual/2026/loc/sydney/poster/153684
     - label: Preprint
       url: https://arxiv.org/abs/2604.17739
     - label: Code
-      url: https://anonymous.4open.science/r/TRUSTEE/README.md
+      url: https://github.com/JamyDon/TRUSTEE
 
 - title: "Do Not Step Into the Same River Twice: Learning to Reason from Trial and Error"
   authors: "**Chenming Tang**, Hsiu-Yuan Huang, Weijie Liu, Clive Bai, Saiyong Yang, Yunfang Wu"
@@ -107,6 +101,8 @@
   date: 2026-10-24
   cv_group: refereed
   links:
+    - label: Publication
+      url: https://aclanthology.org/2026.findings-emnlp.36/
     - label: Preprint
       url: https://arxiv.org/abs/2601.08310
 
