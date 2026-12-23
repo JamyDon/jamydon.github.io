@@ -268,7 +268,11 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 
 /* Home hero --------------------------------------------------------------- */
 
-.hero { margin-bottom: 2.5rem; }
+.hero {
+  padding-bottom: 1.6rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
 
 .hero__top {
   display: flex;
