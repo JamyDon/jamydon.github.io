@@ -25,7 +25,7 @@ bundle exec jekyll serve -l -H localhost   # http://127.0.0.1:4000/
 ```yaml
 - title: "Paper Title"
   authors: "**Chenming Tang**, Coauthor"  # markdown bold for self
-  venue: "ACL 2026"                       # badge text
+  venue: "ACL 2026"                       # short venue label (used on home page)
   venue_full: "Proceedings of the 64th..."
   date: YYYY-MM-DD                         # publication date; newest appears first
   cv_group: refereed | preprint           # which CV section
@@ -50,18 +50,19 @@ excerpt: "Preview text."
 
 ## Styling Notes
 
-- SCSS in `_sass/`, variables in `_variables.scss`, theme colors in `_theme.scss`
-- `.pub-link` (in `_archive.scss`) — pill-button base; variants: `--publication`, `--preprint`, `--code`, `--scholar`, `--cv`, `--contact`
-- `.musing-item` — compact list row; `.musing-item__date-badge` — inline badge
-- Use `var(--...)` from `_theme.scss` for dark-mode-safe colors
-- Dark-mode overrides for pub-link variants live in `_archive.scss`
+- Single-column, no sidebar. All CSS lives in `_sass/_site.scss` (imported by `assets/css/main.scss`); old AcademicPages SCSS and vendor libs were removed.
+- Colors are CSS variables in `:root` / `html[data-theme="dark"]` (`--bg`, `--text`, `--text-muted`, `--heading`, `--border`, `--border-strong`, `--link`, `--link-hover`, `--underline`, `--surface`, `--selection`). Never hardcode colors; no per-component dark overrides.
+- Type scale: 14 / 16 / 20 / 28 px only. Content column max-width 720px.
+- Links: one style — accent color + subtle 1px underline; hover strengthens the underline. No color-coded pills or buttons.
+- Reusable components: `.hero` (home header), `.links-row` + `.sep` (inline `·` link rows), `.entry-list` / `.entry` (publications, musings; `publication-data-single.html` accepts `compact=true` to show short `venue` instead of `venue_full`), `.cv-list` / `.cv-entry` (date column + body; `inline_meta=true` appends `meta` after title), `.score-line`, `.contact-list`.
+- Dark mode: `head/custom.html` sets `data-theme` before paint; `masthead.html` toggles it and saves to `localStorage`.
 
 ## Important Caveats
 
 - **compress.html** minifies HTML to one line — use `/* */` not `//` in inline scripts.
-- **main.min.js** intercepts clicks — register handlers BEFORE it loads, use `e.stopPropagation()`.
-- **Flex inside `.archive`** doesn't work reliably — use `<p>` with inline children instead.
+- **JS**: only inline scripts remain (theme toggle in `masthead.html`, email assembly in `contact.md`); `main.min.js` / jQuery are no longer loaded.
 - **Email protection**: contact page uses `data-u`/`data-d` + JS assembly; no plain email in HTML. `_config.yml` `author.email` is blank.
+- **Paths**: templates use `site.baseurl` (currently empty), not `base_path` (which prepends `site.url` and breaks local preview).
 
 ## Deployment
 

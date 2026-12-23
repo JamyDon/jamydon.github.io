@@ -2,8 +2,6 @@
 layout: compress
 ---
 
-{% include base_path %}
-
 <!doctype html>
 <html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
   <head>
@@ -18,12 +16,7 @@ layout: compress
 
     {{ content }}
 
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
+    {% include footer.html %}
 
     {% include scripts.html %}
     <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=300&t=tt&d=5v5WK9tK-O4b_uJpr1uBYqpfzhEUqvfS_kV8T4-Q5ew&co=2d78ad&cmo=3acc3a&cmn=ff5353&ct=ffffff'></script>

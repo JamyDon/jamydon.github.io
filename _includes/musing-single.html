@@ -1,5 +1,3 @@
-{% include base_path %}
-
 {% if post.id %}
   {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% else %}
@@ -11,7 +9,10 @@
   {% assign excerpt = translation.excerpt %}
 {% endif %}
 
-<div class="musing-item">
-  <p class="musing-item__header"><a href="{{ base_path }}{{ post.url }}" class="musing-item__title">{{ title }}{% if translation %}<span class="musing-item__title-translation"> / {{ translation.title }}</span>{% endif %}</a>&nbsp;&nbsp;<span class="musing-item__date-badge"><i class="fa fa-calendar" aria-hidden="true"></i>&nbsp;{{ post.date | date: "%b %Y" }}</span></p>
-  {% if excerpt %}<p class="musing-item__excerpt">{{ excerpt | markdownify | strip_html | truncate: 150 }}</p>{% endif %}
-</div>
+<article class="entry">
+  <div class="entry__row">
+    <p class="entry__title"><a href="{{ site.baseurl }}{{ post.url }}">{{ title }}{% if translation %}<span class="entry__translation"> / {{ translation.title }}</span>{% endif %}</a></p>
+    <span class="entry__date">{{ post.date | date: "%b %Y" }}</span>
+  </div>
+  {% if excerpt %}<p class="entry__excerpt">{{ excerpt | markdownify | strip_html | truncate: 150 }}</p>{% endif %}
+</article>

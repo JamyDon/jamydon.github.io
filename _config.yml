@@ -185,14 +185,12 @@ defaults:
       type: pages
     values:
       layout: single
-      author_profile: true
   # _musings
   - scope:
       path: ""
       type: musings
     values:
       layout: single
-      author_profile: true
 
 
 # Sass/SCSS

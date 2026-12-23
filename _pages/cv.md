@@ -2,12 +2,11 @@
 layout: archive
 title: "Curriculum Vitae"
 permalink: /cv/
-author_profile: true
 redirect_from:
   - /resume
 ---
 
-<p class="cv-actions"><a href="https://jamydon.github.io/files/CV.pdf" class="pub-link pub-link--cv"><i class="fa fa-download"></i>Download PDF</a> <span class="musing-item__date-badge"><i class="fa fa-calendar" aria-hidden="true"></i>&nbsp;Updated Dec 2026</span></p>
+<p class="links-row"><a href="/files/CV.pdf">Download PDF</a><span class="sep">·</span><span class="links-row__note">Updated Dec 2026</span></p>
 
 ## Education
 
@@ -20,7 +19,7 @@ redirect_from:
 
 <h3 class="cv-subsection-title">Refereed Publications</h3>
 {% assign refereed_pubs = site.data.publications | where: "cv_group", "refereed" | sort: "date" | reverse %}
-<div class="musings-list cv-publications-list">
+<div class="entry-list cv-publications-list">
 {% for pub in refereed_pubs %}
   {% include cv-publication-single.html pub=pub %}
 {% endfor %}
@@ -28,7 +27,7 @@ redirect_from:
 
 <h3 class="cv-subsection-title">Preprints</h3>
 {% assign preprint_pubs = site.data.publications | where: "cv_group", "preprint" | sort: "date" | reverse %}
-<div class="musings-list cv-publications-list">
+<div class="entry-list cv-publications-list">
 {% for pub in preprint_pubs %}
   {% include cv-publication-single.html pub=pub %}
 {% endfor %}
@@ -47,7 +46,7 @@ redirect_from:
 
 ## Honors and Awards
 
-<div class="cv-list cv-list--compact">
+<div class="cv-list">
   {% include cv-entry.html date="2026" title="Top Reviewer" meta="NeurIPS 2026" %}
   {% include cv-entry.html date="2026" title="Ubiquant Scholarship" meta="Ubiquant" %}
   {% include cv-entry.html date="2026" title="Merit Student" meta="Peking University" %}
@@ -60,21 +59,13 @@ redirect_from:
 
 ## Teaching
 
-<div class="cv-list cv-list--compact">
+<div class="cv-list">
   {% include cv-entry.html date="Spring 2025" title="Teaching Assistant, Introduction to Computing (C)" meta="Peking University" detail="Instructor: Prof. Zhifang Sui & Prof. Yunfang Wu" %}
 </div>
 
 ## Standardized Tests
 
-<div class="cv-score-grid">
-  <div class="cv-score">
-    <p class="cv-score__label">TOEFL iBT</p>
-    <p class="cv-score__value">111</p>
-    <p class="cv-score__detail">R: 30 | L: 28 | S: 23 | W: 30</p>
-  </div>
-  <div class="cv-score">
-    <p class="cv-score__label">GRE General Test</p>
-    <p class="cv-score__value">336</p>
-    <p class="cv-score__detail">V: 166 | Q: 170 | AWA: 3.5</p>
-  </div>
+<div class="score-list">
+  <p class="score-line"><span class="score-line__label">TOEFL iBT</span><span class="score-line__value">111</span><span class="score-line__detail">R 30 · L 28 · S 23 · W 30</span></p>
+  <p class="score-line"><span class="score-line__label">GRE</span><span class="score-line__value">336</span><span class="score-line__detail">V 166 · Q 170 · AWA 3.5</span></p>
 </div>
