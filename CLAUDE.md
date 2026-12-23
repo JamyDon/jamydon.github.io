@@ -52,7 +52,7 @@ excerpt: "Preview text."
 
 - Single-column, no sidebar. All CSS lives in `_sass/_site.scss` (imported by `assets/css/main.scss`); old AcademicPages SCSS and vendor libs were removed.
 - Colors are CSS variables in `:root` / `html[data-theme="dark"]` (`--bg`, `--text`, `--text-muted`, `--heading`, `--border`, `--border-strong`, `--link`, `--link-hover`, `--underline`, `--surface`, `--selection`). Never hardcode colors; no per-component dark overrides.
-- Type scale: 14 / 16 / 20 / 28 px only. Content column max-width 720px.
+- Type scale: 14 / 16 / 20 / 28 px only. Content column max-width is `--content-width` in `:root` (currently 860px, chosen so publication titles fit on one line on wide screens).
 - Links: one style — accent color + subtle 1px underline; hover strengthens the underline. No color-coded pills or buttons.
 - Reusable components: `.hero` (home header), `.links-row` + `.sep` (inline `·` link rows), `.entry-list` / `.entry` (publications, musings; `publication-data-single.html` accepts `compact=true` to show short `venue` instead of `venue_full`), `.cv-list` / `.cv-entry` (date column + body; `inline_meta=true` appends `meta` after title), `.score-line`, `.contact-list`.
 - Dark mode: `head/custom.html` sets `data-theme` before paint; `masthead.html` toggles it and saves to `localStorage`.

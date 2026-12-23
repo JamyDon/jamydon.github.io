@@ -37,12 +37,6 @@ redirect_from:
 {% endfor %}
 </div>
 
-## Internship
-
-<div class="cv-list">
-  {% include cv-entry.html date="Jul 2025 - May 2026" title="Research Intern" meta="Tencent HY" inline_meta=true %}
-</div>
-
 ## Selected Honors and Awards
 
 <div class="cv-list">
