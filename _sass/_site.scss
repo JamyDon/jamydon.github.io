@@ -272,7 +272,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 
 .hero__top {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 1.5rem;
 }
 
@@ -312,7 +312,8 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 .hero__intro p + p { margin-top: 0.1rem; }
 
 .hero__name {
-  margin: 0 0 0.6rem;
+  margin: 0 0 0.35rem;
+  color: var(--heading);
   font-size: 28px;
   line-height: 1.2;
   letter-spacing: -0.015em;

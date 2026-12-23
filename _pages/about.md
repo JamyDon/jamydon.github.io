@@ -8,12 +8,12 @@ redirect_from:
 ---
 
 <div class="hero">
-  <h1 class="hero__name">Chenming Tang</h1>
   <div class="hero__top">
     <div class="hero__media">
       <img class="hero__photo" src="/images/CNTower.jpg" alt="Chenming Tang">
     </div>
     <div class="hero__intro">
+      <h1 class="hero__name">Chenming Tang</h1>
       <p>Master's student in Computer Science at Peking University</p>
       <p>Computational Linguistics (CL) &amp; Natural Language Processing (NLP)</p>
     </div>
