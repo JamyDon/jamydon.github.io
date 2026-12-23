@@ -272,7 +272,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 
 .hero__top {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 1.5rem;
 }
 
@@ -300,11 +300,12 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   mask-composite: intersect;
 }
 
-.hero__bio {
+.hero__intro {
   flex: 1 1 auto;
   order: 1;
   min-width: 0;
   margin: 0;
+  color: var(--text-muted);
 }
 
 .hero__name {
