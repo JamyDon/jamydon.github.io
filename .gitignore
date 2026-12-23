@@ -22,3 +22,6 @@ package-lock.json
 
 # Browser-saved research page
 files/Camus’s fundamental philosophical question - 搜索.html
+
+# WorkBuddy project data
+.workbuddy/
