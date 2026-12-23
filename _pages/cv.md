@@ -7,7 +7,7 @@ redirect_from:
   - /resume
 ---
 
-<p class="cv-actions"><a href="https://jamydon.github.io/files/CV.pdf" class="pub-link pub-link--cv"><i class="fa fa-download"></i>Download PDF</a> <span class="musing-item__date-badge"><i class="fa fa-calendar" aria-hidden="true"></i>&nbsp;Updated Sept 2026</span></p>
+<p class="cv-actions"><a href="https://jamydon.github.io/files/CV.pdf" class="pub-link pub-link--cv"><i class="fa fa-download"></i>Download PDF</a> <span class="musing-item__date-badge"><i class="fa fa-calendar" aria-hidden="true"></i>&nbsp;Updated Dec 2026</span></p>
 
 ## Education
 
@@ -39,6 +39,7 @@ redirect_from:
 ## Research Experience
 
 <div class="cv-list">
+  {% include cv-entry.html date="2026 - Now" title="Peking University" meta="Advisor: Prof. Yunfang Wu" detail="Agentic Knowledge Adaptation" %}
   {% include cv-entry.html date="2026 - 2026" title="University of Illinois Urbana-Champaign" meta="Advisor: Prof. Jiawei Han" detail="Agent Memory · Retrieval-augmented Generation" %}
   {% include cv-entry.html date="2025 - 2026" title="Tencent & Peking University" meta="Advisor: Dr. Weijie Liu & Prof. Yunfang Wu" detail="Agentic Reinforcement Learning · Reasoning-oriented Reinforcement Fine-tuning" %}
   {% include cv-entry.html date="2022 - 2025" title="Peking University" meta="Advisor: Prof. Yunfang Wu" detail="Knowledge Editing · Prompting and In-context Learning · Grammatical Error Correction" %}
@@ -47,6 +48,7 @@ redirect_from:
 ## Honors and Awards
 
 <div class="cv-list cv-list--compact">
+  {% include cv-entry.html date="2026" title="Top Reviewer" meta="NeurIPS 2026" %}
   {% include cv-entry.html date="2026" title="Ubiquant Scholarship" meta="Ubiquant" %}
   {% include cv-entry.html date="2026" title="Merit Student" meta="Peking University" %}
   {% include cv-entry.html date="2024" title="Outstanding Graduate" meta="Peking University" %}
