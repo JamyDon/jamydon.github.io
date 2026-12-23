@@ -299,20 +299,19 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   mask-composite: intersect;
 }
 
-.hero__intro {
+.hero__bio {
   flex: 1 1 auto;
   order: 1;
   min-width: 0;
+  margin: 0;
 }
 
 .hero__name {
-  margin: 0 0 0.3rem;
+  margin: 0 0 0.6rem;
   font-size: 28px;
   line-height: 1.2;
   letter-spacing: -0.015em;
 }
-
-.hero__bio { margin: 0; }
 
 .hero__interests {
   margin: 1.1rem 0 0.75rem;

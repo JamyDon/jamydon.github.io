@@ -8,14 +8,12 @@ redirect_from:
 ---
 
 <div class="hero">
+  <h1 class="hero__name">Chenming Tang</h1>
   <div class="hero__top">
     <div class="hero__media">
       <img class="hero__photo" src="/images/CNTower.jpg" alt="Chenming Tang">
     </div>
-    <div class="hero__intro">
-      <h1 class="hero__name">Chenming Tang</h1>
-      <p class="hero__bio">I am a Master's student in <a href="https://cs.pku.edu.cn/English/Home.htm">Computer Science</a> at <a href="https://english.pku.edu.cn/">Peking University</a>, advised by Prof. <a href="https://cs.pku.edu.cn/info/1083/1705.htm">Yunfang Wu</a>. Before that, I got my Bachelor's degree at <a href="http://eecs.pku.edu.cn/en/">School of EECS</a>, <a href="https://english.pku.edu.cn/">Peking University</a>. My research spans various facets of NLP and generally aims to make NLP models better assistants for human through cost-friendly approaches.</p>
-    </div>
+    <p class="hero__bio">I am a Master's student in <a href="https://cs.pku.edu.cn/English/Home.htm">Computer Science</a> at <a href="https://english.pku.edu.cn/">Peking University</a>, advised by Prof. <a href="https://cs.pku.edu.cn/info/1083/1705.htm">Yunfang Wu</a>. Before that, I got my Bachelor's degree at <a href="http://eecs.pku.edu.cn/en/">School of EECS</a>, <a href="https://english.pku.edu.cn/">Peking University</a>. My research spans various facets of NLP and generally aims to make NLP models better assistants for human through cost-friendly approaches.</p>
   </div>
   <p class="hero__interests"><span class="hero__label">Research interests</span> Knowledge-centric NLP · Linguistics for LMs · Personalization · NLP Applications</p>
   <p class="links-row">
@@ -25,17 +23,17 @@ redirect_from:
 
 <script>
 (function () {
-  /* On wide screens, size the square photo to the intro's height. */
+  /* On wide screens, size the square photo to the bio's height. */
   var hero = document.querySelector('.hero');
   if (!hero) return;
-  var intro = hero.querySelector('.hero__intro');
+  var bio = hero.querySelector('.hero__bio');
   var media = hero.querySelector('.hero__media');
   var wide = window.matchMedia('(min-width: 860px)');
   function fit() {
     if (!wide.matches) { media.style.width = ''; return; }
     var w = 0;
     for (var i = 0; i < 10; i++) {
-      var h = intro.offsetHeight;
+      var h = bio.offsetHeight;
       if (Math.abs(h - w) < 1) break;
       w = h;
       media.style.width = w + 'px';
