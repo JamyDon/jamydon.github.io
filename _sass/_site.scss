@@ -240,6 +240,14 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 }
 
 .page__content h2 { margin: 2.4rem 0 0.75rem; }
+
+/* Chapter headings own a strong top rule; light hairlines are only for entries. */
+.page:not(.page--post) .page__content > h2,
+.archive > h2 {
+  margin: 3rem 0 0.85rem;
+  padding-top: 1.05rem;
+  border-top: 1px solid var(--border-strong);
+}
 .page__content p, .page__content li { font-size: 16px; }
 
 .page__citation {
@@ -269,9 +277,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 /* Home hero --------------------------------------------------------------- */
 
 .hero {
-  padding-bottom: 1.6rem;
   margin-bottom: 2rem;
-  border-bottom: 1px solid var(--border);
 }
 
 .hero__top {
