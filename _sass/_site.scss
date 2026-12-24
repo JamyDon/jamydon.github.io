@@ -417,6 +417,11 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 .cv-entry:first-child { padding-top: 0.15rem; }
 .cv-entry:last-child { padding-bottom: 0; }
 
+/* Single-line chapters (education, awards) breathe tighter. */
+.cv-list--compact .cv-entry { padding: 0.42rem 0; }
+.cv-list--compact .cv-entry:first-child { padding-top: 0.1rem; }
+.cv-list--compact .cv-entry:last-child { padding-bottom: 0; }
+
 .cv-entry__date {
   color: var(--text-muted);
   font-size: 14px;

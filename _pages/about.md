@@ -53,7 +53,7 @@ I am a Master's student in [Computer Science](https://cs.pku.edu.cn/English/Home
 
 ## Education
 
-<div class="cv-list">
+<div class="cv-list cv-list--compact">
   {% include cv-entry.html date="2024 - 2027" title="M.S. (Academic) in Computer Science" meta="Peking University" inline_meta=true %}
   {% include cv-entry.html date="2020 - 2024" title="B.S. in Computer Science" meta="Peking University" inline_meta=true %}
 </div>
@@ -71,7 +71,7 @@ I am a Master's student in [Computer Science](https://cs.pku.edu.cn/English/Home
 
 ## Selected Honors and Awards
 
-<div class="cv-list">
+<div class="cv-list cv-list--compact">
   {% include cv-entry.html date="2026" title="Top Reviewer" meta="NeurIPS 2026" inline_meta=true %}
   {% include cv-entry.html date="2026" title="Ubiquant Scholarship" meta="Ubiquant" inline_meta=true %}
   {% include cv-entry.html date="2024" title="Outstanding Graduate" meta="Peking University" inline_meta=true %}
