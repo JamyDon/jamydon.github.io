@@ -188,10 +188,18 @@ th { color: var(--heading); font-weight: 600; }
   text-decoration: none;
   white-space: nowrap;
 }
-.masthead__nav a:hover { color: var(--heading); }
+.masthead__nav a:hover {
+  color: var(--heading);
+  text-decoration: underline;
+  text-decoration-color: var(--underline);
+  text-underline-offset: 6px;
+}
 .masthead__nav a.is-active {
   color: var(--heading);
-  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 6px;
 }
 
 .theme-toggle {
