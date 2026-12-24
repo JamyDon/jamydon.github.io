@@ -340,8 +340,8 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 
 /* Entry lists (publications, musings) ------------------------------------- */
 
-.entry { padding: 1.1rem 0; border-top: 1px solid var(--border); }
-.entry:first-child { padding-top: 0.25rem; border-top: 0; }
+.entry { padding: 1.25rem 0; }
+.entry:first-child { padding-top: 0.1rem; }
 .entry:last-child { padding-bottom: 0; }
 
 .entry__row {
@@ -412,10 +412,9 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   display: grid;
   grid-template-columns: 7.75em minmax(0, 1fr);
   column-gap: 1.15rem;
-  padding: 0.55rem 0;
-  border-top: 1px solid var(--border);
+  padding: 0.7rem 0;
 }
-.cv-entry:first-child { padding-top: 0.15rem; border-top: 0; }
+.cv-entry:first-child { padding-top: 0.15rem; }
 .cv-entry:last-child { padding-bottom: 0; }
 
 .cv-entry__date {
