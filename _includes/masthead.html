@@ -20,11 +20,20 @@
 <script>
 (function () {
   var btn = document.getElementById('theme-toggle');
+  function label() {
+    var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    btn.setAttribute('title', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  }
   btn.addEventListener('click', function () {
     var d = document.documentElement;
     var next = d.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     d.setAttribute('data-theme', next);
     localStorage.setItem('theme', next);
+    label();
+    if (window.__applyThemeColor) window.__applyThemeColor();
   });
+  label();
+  if (window.__applyThemeColor) window.__applyThemeColor();
 })();
 </script>

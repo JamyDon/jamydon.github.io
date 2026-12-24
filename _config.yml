@@ -12,7 +12,7 @@ title                    : "Chenming Tang"
 title_separator          : "-"
 name                     : &name "Chenming Tang"
 description              : &description "Master's student in Computational Linguistics (CL) & Natural Language Processing (NLP)."
-url                      : http://jamydon.online # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://jamydon.online # the base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "JamyDon/jamydon.github.io"
 
@@ -98,7 +98,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "CNTower.jpg" # Open Graph/Twitter default site image (resolved under /images/)
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -109,7 +109,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  provider               : false # false (default), "google", "google-universal", "google-analytics-4", "custom"
   google:
     tracking_id          :
 
@@ -133,9 +133,6 @@ exclude:
   - LICENSE
   - README
   - Rakefile
-  - assets/js/_main.js
-  - assets/js/plugins
-  - assets/js/vendor
   - config
   - gulpfile.js
   - log

@@ -97,6 +97,19 @@ button:focus-visible {
   border-radius: 2px;
 }
 
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  padding: 0.5rem 0.85rem;
+  background: var(--bg);
+  color: var(--link);
+  font-size: 14px;
+  transform: translateY(-110%);
+}
+.skip-link:focus { transform: none; }
+
 strong, b { color: var(--heading); font-weight: 600; }
 small { font-size: 14px; }
 
@@ -301,7 +314,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   position: relative;
   flex: 0 0 auto;
   order: 2;
-  width: 190px;
+  width: 141px;
   margin-right: 12px;
   aspect-ratio: 1 / 1;
   overflow: hidden;
@@ -315,9 +328,9 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   height: 100%;
   object-fit: cover;
   background: var(--surface);
-  -webkit-mask-image: linear-gradient(to bottom, #000 86%, transparent 100%), linear-gradient(to right, #000 94%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 9%, #000 91%, transparent 100%), linear-gradient(to right, transparent 0, #000 7%, #000 93%, transparent 100%);
   -webkit-mask-composite: source-in;
-  mask-image: linear-gradient(to bottom, #000 86%, transparent 100%), linear-gradient(to right, #000 94%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 9%, #000 91%, transparent 100%), linear-gradient(to right, transparent 0, #000 7%, #000 93%, transparent 100%);
   mask-composite: intersect;
 }
 

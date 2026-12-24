@@ -24,29 +24,6 @@ redirect_from:
   </div>
 </div>
 
-<script>
-(function () {
-  /* On wide screens, size the square photo to the intro's height (min 104px). */
-  var hero = document.querySelector('.hero');
-  if (!hero) return;
-  var intro = hero.querySelector('.hero__intro');
-  var media = hero.querySelector('.hero__media');
-  var wide = window.matchMedia('(min-width: 860px)');
-  function fit() {
-    if (!wide.matches) { media.style.width = ''; return; }
-    var w = 0;
-    for (var i = 0; i < 10; i++) {
-      var h = Math.max(intro.offsetHeight, 104);
-      if (Math.abs(h - w) < 1) break;
-      w = h;
-      media.style.width = w + 'px';
-    }
-  }
-  fit();
-  window.addEventListener('resize', fit);
-})();
-</script>
-
 ## Bio
 
 I am a Master's student in [Computer Science](https://cs.pku.edu.cn/English/Home.htm) at [Peking University](https://english.pku.edu.cn/), advised by Prof. [Yunfang Wu](https://cs.pku.edu.cn/info/1083/1705.htm). Before that, I got my Bachelor's degree at [School of EECS](http://eecs.pku.edu.cn/en/), [Peking University](https://english.pku.edu.cn/). My research spans various facets of NLP and generally aims to make NLP models better assistants for human through cost-friendly approaches.
