@@ -189,7 +189,10 @@ th { color: var(--heading); font-weight: 600; }
   white-space: nowrap;
 }
 .masthead__nav a:hover { color: var(--heading); }
-.masthead__nav a.is-active { color: var(--heading); }
+.masthead__nav a.is-active {
+  color: var(--heading);
+  font-weight: 600;
+}
 
 .theme-toggle {
   display: inline-flex;
@@ -621,6 +624,10 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   .masthead__inner { gap: 0.75rem; padding-left: 16px; padding-right: 16px; }
   .masthead__brand { font-size: 15px; }
   .masthead__nav { gap: 0.85rem; font-size: 13.5px; }
+}
+
+@media (max-width: 480px) {
+  .masthead__brand { display: none; }
 }
 
 /* Print ------------------------------------------------------------------- */
