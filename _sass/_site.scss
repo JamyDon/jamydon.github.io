@@ -347,14 +347,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   letter-spacing: -0.015em;
 }
 
-.hero__interests {
-  margin: 0.9rem 0 0.55rem;
-  color: var(--text-muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.hero .links-row { margin: 0; }
+.hero .links-row { margin: 0.55rem 0 0; }
 
 /* Entry lists (publications, musings) ------------------------------------- */
 

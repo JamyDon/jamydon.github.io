@@ -15,11 +15,11 @@ redirect_from:
     </div>
     <div class="hero__intro">
       <h1 class="hero__name">Chenming Tang</h1>
-      <p>Master's student @ Peking University</p>
+      <p>Master's Student</p>
+      <p>Peking University</p>
       <p>Computational Linguistics (CL) &amp; Natural Language Processing (NLP)</p>
-      <p class="hero__interests">Knowledge-centric NLP · Linguistics for LMs · Personalization · NLP Applications</p>
       <div class="links-row">
-        <a href="{{ site.author.googlescholar }}">Google Scholar</a><span class="sep">·</span><a href="https://github.com/{{ site.author.github }}">GitHub</a><span class="sep">·</span><a href="https://twitter.com/{{ site.author.twitter }}">X</a><span class="sep">·</span><a href="{{ '/contact/' | relative_url }}">Contact</a>
+        <a href="{{ site.author.googlescholar }}">Google Scholar</a><span class="sep">·</span><a href="https://github.com/{{ site.author.github }}">GitHub</a><span class="sep">·</span><a href="{{ '/contact/' | relative_url }}">Contact</a>
       </div>
     </div>
   </div>
@@ -27,7 +27,7 @@ redirect_from:
 
 ## Bio
 
-I am a Master's student in [Computer Science](https://cs.pku.edu.cn/English/Home.htm) at [Peking University](https://english.pku.edu.cn/), advised by Prof. [Yunfang Wu](https://cs.pku.edu.cn/info/1083/1705.htm). Before that, I got my Bachelor's degree at [School of EECS](http://eecs.pku.edu.cn/en/), [Peking University](https://english.pku.edu.cn/). My research spans various facets of NLP and generally aims to make NLP models better assistants for human through cost-friendly approaches.
+I am a Master's student in [Computer Science](https://cs.pku.edu.cn/English/Home.htm) at [Peking University](https://english.pku.edu.cn/), advised by Prof. [Yunfang Wu](https://cs.pku.edu.cn/info/1083/1705.htm). Before that, I got my Bachelor's degree at [School of EECS](http://eecs.pku.edu.cn/en/), [Peking University](https://english.pku.edu.cn/). My research spans various facets of NLP and generally aims to make NLP models better assistants for human through cost-friendly approaches. My research interests include Knowledge-centric NLP, Linguistics for LMs, Personalization, and NLP Applications.
 
 ## Education
 
