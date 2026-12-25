@@ -6,13 +6,14 @@ redirect_from:
   - /resume
 ---
 
-<p class="links-row"><a href="/files/CV.pdf">Download PDF</a><span class="sep">·</span><span class="links-row__note">Updated Dec 2026</span></p>
+<p class="links-row"><a href="{{ '/files/CV.pdf' | relative_url }}">Download PDF</a><span class="sep">·</span><span class="links-row__note">Updated Dec 2026</span></p>
 
 ## Education
 
 <div class="cv-list cv-list--compact">
-  {% include cv-entry.html date="2024 - 2027" title="M.S. (Academic) in Computer Science" meta="Peking University" inline_meta=true %}
-  {% include cv-entry.html date="2020 - 2024" title="B.S. in Computer Science" meta="Peking University" inline_meta=true %}
+  {% for item in site.data.cv.education %}
+    {% include cv-entry.html date=item.date title=item.title meta=item.meta inline_meta=true %}
+  {% endfor %}
 </div>
 
 ## Publications
@@ -21,7 +22,7 @@ redirect_from:
 {% assign refereed_pubs = site.data.publications | where: "cv_group", "refereed" | sort: "date" | reverse %}
 <div class="entry-list cv-publications-list">
 {% for pub in refereed_pubs %}
-  {% include cv-publication-single.html pub=pub %}
+  {% include publication-data-single.html pub=pub %}
 {% endfor %}
 </div>
 
@@ -29,7 +30,7 @@ redirect_from:
 {% assign preprint_pubs = site.data.publications | where: "cv_group", "preprint" | sort: "date" | reverse %}
 <div class="entry-list cv-publications-list">
 {% for pub in preprint_pubs %}
-  {% include cv-publication-single.html pub=pub %}
+  {% include publication-data-single.html pub=pub %}
 {% endfor %}
 </div>
 
@@ -47,14 +48,9 @@ redirect_from:
 ## Honors and Awards
 
 <div class="cv-list cv-list--compact">
-  {% include cv-entry.html date="2026" title="Top Reviewer" meta="NeurIPS 2026" %}
-  {% include cv-entry.html date="2026" title="Ubiquant Scholarship" meta="Ubiquant" %}
-  {% include cv-entry.html date="2026" title="Merit Student" meta="Peking University" %}
-  {% include cv-entry.html date="2024" title="Outstanding Graduate" meta="Peking University" %}
-  {% include cv-entry.html date="2023" title="Exceptional Award for Academic Innovation (top 1%)" meta="Peking University" %}
-  {% include cv-entry.html date="2023" title="Merit Student" meta="Peking University" %}
-  {% include cv-entry.html date="2023" title="First prize" meta="The 12th CCF International Conference on Natural Language Processing and Chinese Computing (NLPCC 2023) Shared Task 1: Chinese Grammatical Error Correction" %}
-  {% include cv-entry.html date="2022" title="Second place" meta="The 21st China National Conference on Computational Linguistics (CCL 2022) Shared Task Track 4: Multi-reference Multi-source Chinese Learner Text Correction" %}
+  {% for item in site.data.cv.honors %}
+    {% include cv-entry.html date=item.date title=item.title meta=item.meta %}
+  {% endfor %}
 </div>
 
 ## Teaching

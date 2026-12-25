@@ -1,0 +1,40 @@
+# Single source for Education and Honors; rendered on both the home page and CV.
+# home_selected marks the entries shown under "Selected Honors and Awards" on the home page.
+
+education:
+  - date: "2024 - 2027"
+    title: "M.S. (Academic) in Computer Science"
+    meta: "Peking University"
+  - date: "2020 - 2024"
+    title: "B.S. in Computer Science"
+    meta: "Peking University"
+
+honors:
+  - date: "2026"
+    title: "Top Reviewer"
+    meta: "NeurIPS 2026"
+    home_selected: true
+  - date: "2026"
+    title: "Ubiquant Scholarship"
+    meta: "Ubiquant"
+    home_selected: true
+  - date: "2026"
+    title: "Merit Student"
+    meta: "Peking University"
+  - date: "2024"
+    title: "Outstanding Graduate"
+    meta: "Peking University"
+    home_selected: true
+  - date: "2023"
+    title: "Exceptional Award for Academic Innovation (top 1%)"
+    meta: "Peking University"
+    home_selected: true
+  - date: "2023"
+    title: "Merit Student"
+    meta: "Peking University"
+  - date: "2023"
+    title: "First prize"
+    meta: "The 12th CCF International Conference on Natural Language Processing and Chinese Computing (NLPCC 2023) Shared Task 1: Chinese Grammatical Error Correction"
+  - date: "2022"
+    title: "Second place"
+    meta: "The 21st China National Conference on Computational Linguistics (CCL 2022) Shared Task Track 4: Multi-reference Multi-source Chinese Learner Text Correction"

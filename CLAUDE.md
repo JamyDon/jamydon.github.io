@@ -15,6 +15,7 @@ bundle exec jekyll serve -l -H localhost   # http://127.0.0.1:4000/
 
 - `_pages/` — `about.md`, `cv.md`, `publications.md`, `musings.md`, `contact.md`
 - `_data/publications.yml` — All publications (title, authors, venue, venue_full, date, links)
+- `_data/cv.yml` — Education + Honors (single source for both home and CV; `home_selected: true` on the home-page subset)
 - `_data/navigation.yml` — Top nav menu
 - `_musings/YYYY-MM-DD-slug.md` — Blog-like posts (Jekyll collection, has individual pages)
 - `_includes/publication-data-single.html` — Renders one publication from data file
@@ -60,9 +61,11 @@ excerpt: "Preview text."
 ## Important Caveats
 
 - **compress.html** minifies HTML to one line — use `/* */` not `//` in inline scripts.
-- **JS**: only inline scripts remain (theme toggle in `masthead.html`, email assembly in `contact.md`); `main.min.js` / jQuery are no longer loaded.
-- **Email protection**: contact page uses `data-u`/`data-d` + JS assembly; no plain email in HTML. `_config.yml` `author.email` is blank.
-- **Paths**: templates use `site.baseurl` (currently empty), not `base_path` (which prepends `site.url` and breaks local preview).
+- **JS**: only inline scripts remain (theme init in `head/custom.html`, toggle in `masthead.html`, email assembly in `contact.md`). No MathJax / jQuery / external scripts are loaded.
+- **Email protection**: contact page uses `data-u`/`data-d` + JS assembly; no plain email in HTML.
+- **Paths**: use `relative_url` for in-site URLs (`/`, `/cv/`, `/images/...`, `/assets/...`) and `absolute_url` for canonical/og/JSON-LD. Don't hardcode root-relative paths or reintroduce `base_path`.
+- **Published files**: `_config.yml` `exclude` keeps `CLAUDE.md`, `README.md`, `.claude/`, `.workbuddy/` out of the build (github-pages renders root `.md` files unless excluded). Check `_site/sitemap.xml` if adding new root files.
+- **Bilingual musings**: the English companion carries `original_path`; everything else (list filtering, excerpt, toggle) keys off that single field.
 
 ## Deployment
 

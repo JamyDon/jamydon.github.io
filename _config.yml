@@ -1,151 +1,54 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve -l -H localhost`. If you change this file, please restart the 
-# server process.
+# Site settings — see CLAUDE.md for structure and editing notes.
 
-# Basic Site Settings
 locale                   : "en-US"
 title                    : "Chenming Tang"
 title_separator          : "-"
-name                     : &name "Chenming Tang"
-description              : &description "Master's student in Computational Linguistics (CL) & Natural Language Processing (NLP)."
-url                      : https://jamydon.online # the base hostname & protocol for your site
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
+name                     : "Chenming Tang"
+description              : "Master's student in Computational Linguistics (CL) & Natural Language Processing (NLP)."
+url                      : https://jamydon.online
+baseurl                  : ""
 repository               : "JamyDon/jamydon.github.io"
 
-# Site Author - The following control what appear as part of the author content on the side bar.
-#               If a field is blank the icon and link will not appear, otherwise it will be shown.
-#               Additional customization can be done by editing /_includes/author-profile.html
 author:
-  # Biographic information
-  avatar           : "CNTower.jpg"
-  name             : "Chenming Tang"
-  pronouns         : # example: "she/her"  
-  bio              : "Master's student in Computational Linguistics (CL) & Natural Language Processing (NLP)."
-  location         : "Earth"
-  employer         : "Peking University"
-  uri              : # URL
-  email            : # removed to avoid spam crawlers 
+  name                   : "Chenming Tang"
+  bio                    : "Master's student in Computational Linguistics (CL) & Natural Language Processing (NLP)."
+  googlescholar          : "https://scholar.google.com/citations?user=qQ6PBaMAAAAJ"
+  github                 : "JamyDon"
+  twitter                : "chenming_tang"
 
-  # Academic websites
-  arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=qQ6PBaMAAAAJ"
-  impactstory      : # URL
-  orcid            : # "http://orcid.org/yourorcidurl"
-  semantic         : # URL
-  pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : # URL
-
-  # Repositories and software development
-  bitbucket        : # Username - Update with your username on the site
-  codepen          : # Username
-  dribbble         : # Username
-  github           : "JamyDon"
-  kaggle           : # Username  
-  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
-
-  # Social media
-  bluesky          : # "bsky.app" # Replace this with you Bluesky username
-  facebook         : # Username
-  flickr           : # Username
-  foursquare       : # Username
-  goodreads        : # Username
-  google_plus      : # Username
-  keybase          : # Username
-  instagram        : # Username
-  lastfm           : # Username
-  linkedin         : # Username
-  mastodon         : # URL
-  medium           : # URL
-  pinterest        : # Username
-  soundcloud       : # Username
-  steam            : # Username
-  telegram         : # URL
-  tumblr           : # Username
-  twitter          : "chenming_tang"
-  vine             : # Username
-  weibo            : # Username
-  wikipedia        : # Username
-  xing             : # Username
-  youtube          : # Username
-  zhihu            : # URL
-
-
-# Site Settings
-teaser                   : # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
-breadcrumbs              : false # true, false (default)
-words_per_minute         : 160
-future                   : true
-atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
-  path                   : # blank (default) uses feed.xml
-
-
-# SEO Related
-google_site_verification :
-bing_site_verification   :
-alexa_site_verification  :
-yandex_site_verification :
-
-
-# Social Sharing
+# SEO / social sharing
 twitter:
-  username               : &twitter
-facebook:
-  username               :
-  app_id                 :
-  publisher              :
-og_image                 : "CNTower.jpg" # Open Graph/Twitter default site image (resolved under /images/)
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
-social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  username               : "chenming_tang"
+og_image                 : "CNTower.jpg" # resolved under /images/
 
+# Feed
+atom_feed:
+  hide                   : false
+  path                   : # blank uses /feed.xml
 
-# Analytics
-analytics:
-  provider               : false # false (default), "google", "google-universal", "google-analytics-4", "custom"
-  google:
-    tracking_id          :
+future                   : true
 
-
-# Reading Files
+# Reading files
 include:
-  - .htaccess
   - _pages
   - files
 exclude:
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - .asset-cache
-  - .bundle
-  - .jekyll-assets-cache
+  - .workbuddy
+  - .claude
   - .sass-cache
-  - CHANGELOG
-  - Capfile
+  - .bundle
   - Gemfile
-  - Gruntfile.js
+  - Gemfile.lock
   - LICENSE
-  - README
-  - Rakefile
-  - config
-  - gulpfile.js
-  - log
+  - README.md
+  - CLAUDE.md
   - node_modules
-  - package.json
-  - tmp
   - vendor
-keep_files:
-  - .git
-  - .svn
+  - local
+  - tmp
+  - log
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
-
 
 # Conversion
 markdown: kramdown
@@ -154,8 +57,6 @@ lsi: false
 excerpt_separator: "\n\n"
 incremental: false
 
-
-# Markdown Processing
 kramdown:
   input: GFM
   hard_wrap: false
@@ -166,59 +67,41 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
-
 # Collections
 collections:
   musings:
     output: true
     permalink: /:collection/:path/
 
-
 # Defaults
 defaults:
-  # _pages
   - scope:
       path: ""
       type: pages
     values:
       layout: single
-  # _musings
   - scope:
       path: ""
       type: musings
     values:
       layout: single
 
-
 # Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
-
+  style: compressed
 
 # Outputting
 permalink: /:categories/:title/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/Los_Angeles
 
-
-# Plugins
+# Plugins (github-pages whitelist)
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
   - jekyll-feed
   - jekyll-redirect-from
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
 
-
-# HTML Compression
-# - http://jch.penibelst.de/
+# HTML compression
 compress_html:
   clippings: all
   ignore:

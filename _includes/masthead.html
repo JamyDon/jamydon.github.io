@@ -1,12 +1,12 @@
 <header class="masthead">
   <div class="masthead__inner">
-    <a class="masthead__brand" href="{{ site.baseurl }}/">{{ site.title }}</a>
+    <a class="masthead__brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <nav class="masthead__nav" aria-label="Main">
       {% for link in site.data.navigation.main %}
         {% if link.url contains 'http' %}
           {% assign href = link.url %}
         {% else %}
-          {% assign href = site.baseurl | append: link.url %}
+          {% assign href = link.url | relative_url %}
         {% endif %}
         <a href="{{ href }}"{% if page.url == link.url %} class="is-active" aria-current="page"{% endif %}>{{ link.title }}</a>
       {% endfor %}
@@ -19,21 +19,22 @@
 </header>
 <script>
 (function () {
+  var root = document.documentElement;
   var btn = document.getElementById('theme-toggle');
-  function label() {
-    var dark = document.documentElement.getAttribute('data-theme') === 'dark';
-    btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
-    btn.setAttribute('title', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  var meta = document.querySelector('meta[name="theme-color"]');
+  function sync() {
+    var dark = root.getAttribute('data-theme') === 'dark';
+    var next = dark ? 'Switch to light mode' : 'Switch to dark mode';
+    btn.setAttribute('aria-label', next);
+    btn.setAttribute('title', next);
+    if (meta) meta.setAttribute('content', getComputedStyle(root).getPropertyValue('--bg').trim());
   }
   btn.addEventListener('click', function () {
-    var d = document.documentElement;
-    var next = d.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    d.setAttribute('data-theme', next);
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
     localStorage.setItem('theme', next);
-    label();
-    if (window.__applyThemeColor) window.__applyThemeColor();
+    sync();
   });
-  label();
-  if (window.__applyThemeColor) window.__applyThemeColor();
+  sync();
 })();
 </script>

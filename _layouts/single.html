@@ -3,31 +3,22 @@ layout: default
 ---
 
 {% assign musing_translation = site.musings | where: "original_path", page.path | first %}
-{% assign page_description = page.excerpt %}
-{% if musing_translation and page.excerpt == "xxx" %}
-  {% assign page_description = musing_translation.excerpt %}
-{% endif %}
 
 <div id="main" role="main" tabindex="-1">
   <article class="page{% if page.collection == 'musings' %} page--post{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-    {% if page_description %}<meta itemprop="description" content="{{ page_description | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
+    {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
-    {% if page.modified %}<meta itemprop="dateModified" content="{{ page.modified | date: "%B %d, %Y" }}">{% endif %}
 
     <div class="page__inner-wrap">
       <header>
         {% if page.title and page.hide_title != true %}
-          <h1 class="page__title{% if musing_translation %} page__title--translated{% endif %}" itemprop="headline">
+          <h1 class="page__title" itemprop="headline">
             <span class="page__title-original">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</span>{% if musing_translation %}<span class="page__title-translation">({{ musing_translation.title }})</span>{% endif %}
           </h1>
         {% endif %}
-        {% if page.modified %}
-          <p class="page__meta"><time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
-        {% elsif page.venue and page.date %}
-          <p class="page__meta">Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }}</p>
-        {% elsif page.date %}
-          <p class="page__meta"><time datetime="{{ page.date | date_to_xmlschema }}">{% if page.collection == "musings" %}{{ page.date | default: "1900-01-01" | date: "%B %Y" }}{% else %}{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}{% endif %}</time></p>
+        {% if page.date %}
+          <p class="page__meta"><time datetime="{{ page.date | date_to_xmlschema }}">{% if page.collection == "musings" %}{{ page.date | date: "%B %Y" }}{% else %}{{ page.date | date: "%B %d, %Y" }}{% endif %}</time></p>
         {% endif %}
       </header>
 
@@ -52,20 +43,6 @@ layout: default
         {% else %}
           {{ content }}
         {% endif %}
-
-        {% if page.citation and page.paperurl and page.slidesurl %}
-          <p class="page__citation">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Download Paper</a> | <a href="{{ page.slidesurl }}">Download Slides</a></p>
-        {% elsif page.citation and page.paperurl %}
-          <p class="page__citation">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Download Paper</a></p>
-        {% elsif page.citation and page.slidesurl %}
-          <p class="page__citation">Recommended citation: {{ page.citation }}<br /><a href="{{ page.slidesurl }}">Download Slides</a></p>
-        {% elsif page.citation %}
-          <p class="page__citation">Recommended citation: {{ page.citation }}</p>
-        {% elsif page.slidesurl %}
-          <p class="page__citation"><a href="{{ page.slidesurl }}">Download Slides</a></p>
-        {% endif %}
-
-        {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
     </div>
   </article>

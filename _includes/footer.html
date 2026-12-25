@@ -2,8 +2,8 @@
   <div class="site-footer__inner">
     <p class="site-footer__links">
       {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">GitHub</a><span class="sep">·</span>{% endif %}
-      {% if site.atom_feed.hide != true %}<a href="{{ site.baseurl }}/feed.xml">RSS</a><span class="sep">·</span>{% endif %}
-      <a href="{{ site.baseurl }}/contact/">Contact</a>
+      {% if site.atom_feed.hide != true %}<a href="{{ '/feed.xml' | relative_url }}">RSS</a><span class="sep">·</span>{% endif %}
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
     </p>
     <p class="site-footer__copy">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</p>
   </div>

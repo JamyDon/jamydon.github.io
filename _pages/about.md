@@ -1,8 +1,9 @@
 ---
 permalink: /
 title: "Chenming Tang"
+description: "Master's student in Computer Science at Peking University, working on Computational Linguistics and Natural Language Processing."
 hide_title: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
@@ -10,7 +11,7 @@ redirect_from:
 <div class="hero">
   <div class="hero__top">
     <div class="hero__media">
-      <img class="hero__photo" src="/images/CNTower.jpg" alt="Chenming Tang">
+      <img class="hero__photo" src="{{ '/images/CNTower.jpg' | relative_url }}" alt="Chenming Tang">
     </div>
     <div class="hero__intro">
       <h1 class="hero__name">Chenming Tang</h1>
@@ -18,7 +19,7 @@ redirect_from:
       <p>Computational Linguistics (CL) &amp; Natural Language Processing (NLP)</p>
       <p class="hero__interests">Knowledge-centric NLP · Linguistics for LMs · Personalization · NLP Applications</p>
       <div class="links-row">
-        <a href="https://scholar.google.com/citations?user=qQ6PBaMAAAAJ">Google Scholar</a><span class="sep">·</span><a href="https://github.com/JamyDon">GitHub</a><span class="sep">·</span><a href="https://twitter.com/chenming_tang">X</a><span class="sep">·</span><a href="/contact/">Contact</a>
+        <a href="{{ site.author.googlescholar }}">Google Scholar</a><span class="sep">·</span><a href="https://github.com/{{ site.author.github }}">GitHub</a><span class="sep">·</span><a href="https://twitter.com/{{ site.author.twitter }}">X</a><span class="sep">·</span><a href="{{ '/contact/' | relative_url }}">Contact</a>
       </div>
     </div>
   </div>
@@ -31,13 +32,14 @@ I am a Master's student in [Computer Science](https://cs.pku.edu.cn/English/Home
 ## Education
 
 <div class="cv-list cv-list--compact">
-  {% include cv-entry.html date="2024 - 2027" title="M.S. (Academic) in Computer Science" meta="Peking University" inline_meta=true %}
-  {% include cv-entry.html date="2020 - 2024" title="B.S. in Computer Science" meta="Peking University" inline_meta=true %}
+  {% for item in site.data.cv.education %}
+    {% include cv-entry.html date=item.date title=item.title meta=item.meta inline_meta=true %}
+  {% endfor %}
 </div>
 
 ## Selected Publications
 
-<p class="links-row"><a href="https://scholar.google.com/citations?user=qQ6PBaMAAAAJ">Google Scholar</a><span class="sep">·</span><a href="/publications/">Full list</a></p>
+<p class="links-row"><a href="{{ site.author.googlescholar }}">Google Scholar</a><span class="sep">·</span><a href="{{ '/publications/' | relative_url }}">Full list</a></p>
 
 {% assign selected_pubs = site.data.publications | where: "home_selected", true | sort: "date" | reverse %}
 <div class="entry-list home-publications">
@@ -49,10 +51,10 @@ I am a Master's student in [Computer Science](https://cs.pku.edu.cn/English/Home
 ## Selected Honors and Awards
 
 <div class="cv-list cv-list--compact">
-  {% include cv-entry.html date="2026" title="Top Reviewer" meta="NeurIPS 2026" inline_meta=true %}
-  {% include cv-entry.html date="2026" title="Ubiquant Scholarship" meta="Ubiquant" inline_meta=true %}
-  {% include cv-entry.html date="2024" title="Outstanding Graduate" meta="Peking University" inline_meta=true %}
-  {% include cv-entry.html date="2023" title="Exceptional Award for Academic Innovation (top 1%)" meta="Peking University" inline_meta=true %}
+  {% assign home_honors = site.data.cv.honors | where: "home_selected", true %}
+  {% for item in home_honors %}
+    {% include cv-entry.html date=item.date title=item.title meta=item.meta inline_meta=true %}
+  {% endfor %}
 </div>
 
 ## /etc
